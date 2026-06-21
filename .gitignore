@@ -66,3 +66,4 @@ frontend/*.local
 # Ignore all uploaded files EXCEPT the .gitkeep file (to preserve the folder)
 backend/uploads/*
 !backend/uploads/.gitkeep
+backend/uploads/*
